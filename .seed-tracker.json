@@ -78,8 +78,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.21-format-two-numbers-with-width-padding",
       "lastSolvedAt": "2026-12-17T15:27:49.646Z"
+    },
+    "Q0.14": {
+      "questionId": "Q0.14",
+      "title": "ASCII Code to Character",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
+      "lastSolvedAt": "2026-12-17T15:27:55.941Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T15:27:49.646Z"
+  "lastSynced": "2026-12-17T15:27:55.941Z"
 }
