@@ -26,8 +26,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
       "lastSolvedAt": "2026-12-17T15:26:10.956Z"
+    },
+    "Q0.23": {
+      "questionId": "Q0.23",
+      "title": "Size of Integer in Bytes",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.23-size-of-integer-in-bytes",
+      "lastSolvedAt": "2026-12-17T15:26:17.832Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T15:26:10.956Z"
+  "lastSynced": "2026-12-17T15:26:17.832Z"
 }
