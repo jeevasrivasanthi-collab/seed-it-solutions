@@ -104,8 +104,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.22-print-float-in-scientific-notation",
       "lastSolvedAt": "2026-12-17T15:28:02.440Z"
+    },
+    "Q0.29": {
+      "questionId": "Q0.29",
+      "title": "Sort Three Integers",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.29-sort-three-integers",
+      "lastSolvedAt": "2026-12-18T15:17:54.063Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T15:28:02.441Z"
+  "lastSynced": "2026-12-18T15:17:54.063Z"
 }
