@@ -117,8 +117,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.29-sort-three-integers",
       "lastSolvedAt": "2026-12-18T15:17:54.063Z"
+    },
+    "Q0.35": {
+      "questionId": "Q0.35",
+      "title": "Check Divisibility by 3",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.35-check-divisibility-by-3",
+      "lastSolvedAt": "2026-12-18T15:18:00.997Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T15:17:54.063Z"
+  "lastSynced": "2026-12-18T15:18:00.997Z"
 }
