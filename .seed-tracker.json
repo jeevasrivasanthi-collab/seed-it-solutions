@@ -208,8 +208,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.152-average-of-array-elements",
       "lastSolvedAt": "2026-12-23T15:33:43.920Z"
+    },
+    "Q0.148": {
+      "questionId": "Q0.148",
+      "title": "Descending Consecutive Sequence from Total Sum",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum",
+      "lastSolvedAt": "2026-12-23T15:34:36.605Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-23T15:33:43.920Z"
+  "lastSynced": "2026-12-23T15:34:36.605Z"
 }
