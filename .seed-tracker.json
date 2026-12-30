@@ -377,8 +377,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.323-top-k-frequent-elements",
       "lastSolvedAt": "2026-12-30T14:05:02.630Z"
+    },
+    "Q0.321": {
+      "questionId": "Q0.321",
+      "title": "Valid Anagram",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.321-valid-anagram",
+      "lastSolvedAt": "2026-12-30T14:05:43.226Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-30T14:05:02.630Z"
+  "lastSynced": "2026-12-30T14:05:43.226Z"
 }
