@@ -4,7 +4,7 @@
  * Difficulty: Easy
  * Level: Level 1
  * Platform: SEED-IT Platform (https://seedit.site)
- * Date Solved: 2026-12-24
+ * Date Solved: 2026-12-31
  * Language: java
  */
 
@@ -13,27 +13,26 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        String s=sc.nextLine();
+        String str=sc.nextLine();
         int max=0;
-      char ans=' ';
-      for(int i=0;i<s. length();i++)
-        {
-          char c=s.charAt(i);
-          int count=0;
-          for(int j=0;j<s.length();j++)
-            {
-              if(c==s.charAt(j)&&c!=' ')
-                count++;
-            }
-          if(count>max)
+      char ch=' ';
+        for(int i=0;i<str.length();i++)
           {
-            max=count;
-            ans=c;
+          int count=0;
+        for(int j=0;j<str.length();j++){
+          if(str.charAt(i)==str.charAt(j)){
+          count++;
           }
         }
-       System.out.println(ans+":"+max);
-          
-      
+      if(max<count&&str.charAt(i)!=' ')
+      {
+        max=count;
+        ch=str.charAt(i);
+        }
+          }
+        System.out.print(ch+":"+max);
+        
+       
         // Write your solution here
     }
 }
