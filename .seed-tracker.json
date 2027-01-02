@@ -285,7 +285,7 @@
         "java"
       ],
       "folderPath": "Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number",
-      "lastSolvedAt": "2027-01-02T15:32:22.690Z"
+      "lastSolvedAt": "2027-01-02T15:24:07.449Z"
     },
     "Q0.180": {
       "questionId": "Q0.180",
@@ -428,7 +428,7 @@
         "java"
       ],
       "folderPath": "Problems/Level-1/General/Q0.290-armstrong-number-check",
-      "lastSolvedAt": "2027-01-02T15:25:57.830Z"
+      "lastSolvedAt": "2027-01-02T15:32:24.898Z"
     },
     "Q507": {
       "questionId": "Q507",
@@ -510,5 +510,5 @@
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-02T15:32:22.690Z"
+  "lastSynced": "2027-01-02T15:32:24.899Z"
 }
