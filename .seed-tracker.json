@@ -494,8 +494,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.209-check-happy-number",
       "lastSolvedAt": "2027-01-02T15:26:41.604Z"
+    },
+    "Q0.240": {
+      "questionId": "Q0.240",
+      "title": "Check Consecutive Elements in Array",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.240-check-consecutive-elements-in-array",
+      "lastSolvedAt": "2027-01-02T15:26:48.329Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-02T15:26:41.604Z"
+  "lastSynced": "2027-01-02T15:26:48.329Z"
 }
