@@ -403,8 +403,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.227-reverse-second-half-of-array",
       "lastSolvedAt": "2026-12-31T14:49:01.075Z"
+    },
+    "Q0.240": {
+      "questionId": "Q0.240",
+      "title": "Check Consecutive Elements in Array",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.240-check-consecutive-elements-in-array",
+      "lastSolvedAt": "2027-01-02T15:24:16.218Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-02T15:24:07.449Z"
+  "lastSynced": "2027-01-02T15:24:16.218Z"
 }
