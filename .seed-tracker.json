@@ -455,8 +455,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q268-missing-number",
       "lastSolvedAt": "2027-01-02T15:26:15.021Z"
+    },
+    "Q1137": {
+      "questionId": "Q1137",
+      "title": "N-th Tribonacci Number Problem",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q1137-n-th-tribonacci-number-problem",
+      "lastSolvedAt": "2027-01-02T15:26:24.406Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-02T15:26:15.021Z"
+  "lastSynced": "2027-01-02T15:26:24.406Z"
 }
