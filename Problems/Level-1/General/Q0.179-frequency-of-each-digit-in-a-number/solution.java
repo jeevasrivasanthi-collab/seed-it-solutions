@@ -4,7 +4,7 @@
  * Difficulty: Easy
  * Level: Level 1
  * Platform: SEED-IT Platform (https://seedit.site)
- * Date Solved: 2026-12-25
+ * Date Solved: 2027-01-02
  * Language: java
  */
 
@@ -13,17 +13,23 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        String n=sc.nextLine();
-        for(int i=0;i<=9;i++)
-          {
-            int count=0;
-            for(int j=0;j<n.length();j++)
-              {
-               if(n.charAt(j)==(char)(i+'0'))
-                 count++;
-              }
-              System.out.println(i+" : "+count);
+      
+      String n=sc.next();
+      int arr[]=new int[10];
+      int i=0;
+      while(i<n.length())
+      {
+        int digit=n.charAt(i)-'0';
+        arr[digit]++;
+        i++;
+      }
+    i=0;
+      while(i<10)
+        {
+            System.out.println(i+ " : "+arr[i]);
+          i++;
+            
           }
+        }
         // Write your solution here
     }
-}
