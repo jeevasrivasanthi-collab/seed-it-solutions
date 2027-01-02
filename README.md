@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-32%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-4-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-28-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-33%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-4-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-29-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 32 solutions
+- **JAVA**: 33 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2027-01-02 | [Q0.290 - Armstrong Number Check](./Problems/Level-1/General/Q0.290-armstrong-number-check) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.290-armstrong-number-check) |
 | 2027-01-02 | [Q0.207 - Check Trimorphic Number](./Problems/Level-1/General/Q0.207-check-trimorphic-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.207-check-trimorphic-number) |
 | 2027-01-02 | [Q0.179 - Frequency of Each Digit in a Number](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) |
 | 2026-12-31 | [Q0.227 - Reverse Second Half of Array](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) |
@@ -38,12 +39,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-18 | [Q0.44 - Valid Triangle by Three Sides](./Problems/Level-1/Math/Q0.44-valid-triangle-by-three-sides) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.44-valid-triangle-by-three-sides) |
 | 2026-12-18 | [Q0.35 - Check Divisibility by 3](./Problems/Level-1/Math/Q0.35-check-divisibility-by-3) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.35-check-divisibility-by-3) |
 | 2026-12-18 | [Q0.29 - Sort Three Integers](./Problems/Level-1/Math/Q0.29-sort-three-integers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.29-sort-three-integers) |
-| 2026-12-17 | [Q0.22 - Print Float in Scientific Notation](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (32 Problems)</b></summary>
+<summary><b>Level 1 (33 Problems)</b></summary>
 
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) `Beginner` · java
 - [Q0.9 — Print Integer with Explicit Sign](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) `Easy` · java
@@ -75,6 +75,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.269 — Most Frequent Character in String](./Problems/Level-1/General/Q0.269-most-frequent-character-in-string) `Easy` · java
 - [Q0.271 — Print Duplicate Characters in String](./Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string) `Easy` · java
 - [Q0.278 — Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) `Easy` · java
+- [Q0.290 — Armstrong Number Check](./Problems/Level-1/General/Q0.290-armstrong-number-check) `Easy` · java
 - [Q0.321 — Valid Anagram](./Problems/Level-1/General/Q0.321-valid-anagram) `Easy` · java
 - [Q0.323 — Top K Frequent Elements](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) `Easy` · java
 
