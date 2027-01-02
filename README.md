@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-38%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-4-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-34-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-39%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-4-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-35-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 38 solutions
+- **JAVA**: 39 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2027-01-02 | [Q0.240 - Check Consecutive Elements in Array](./Problems/Level-1/General/Q0.240-check-consecutive-elements-in-array) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.240-check-consecutive-elements-in-array) |
 | 2027-01-02 | [Q0.209 - Check Happy Number](./Problems/Level-1/General/Q0.209-check-happy-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.209-check-happy-number) |
 | 2027-01-02 | [Q263 - Ugly Number Problem](./Problems/Level-1/General/Q263-ugly-number-problem) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q263-ugly-number-problem) |
 | 2027-01-02 | [Q1137 - N-th Tribonacci Number Problem](./Problems/Level-1/General/Q1137-n-th-tribonacci-number-problem) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q1137-n-th-tribonacci-number-problem) |
@@ -38,12 +39,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-23 | [Q0.148 - Descending Consecutive Sequence from Total Sum](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) |
 | 2026-12-23 | [Q0.152 - Average of Array Elements](./Problems/Level-1/General/Q0.152-average-of-array-elements) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.152-average-of-array-elements) |
 | 2026-12-22 | [Q0.76 - Consecutive Number Triangle Pattern](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) |
-| 2026-12-22 | [Q0.77 - Reverse Number Triangle Pattern](./Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (38 Problems)</b></summary>
+<summary><b>Level 1 (39 Problems)</b></summary>
 
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) `Beginner` · java
 - [Q0.9 — Print Integer with Explicit Sign](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) `Easy` · java
@@ -72,6 +72,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.209 — Check Happy Number](./Problems/Level-1/General/Q0.209-check-happy-number) `Easy` · java
 - [Q0.227 — Reverse Second Half of Array](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) `Easy` · java
 - [Q0.233 — Count Elements Greater Than All Prior Elements](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) `Easy` · java
+- [Q0.240 — Check Consecutive Elements in Array](./Problems/Level-1/General/Q0.240-check-consecutive-elements-in-array) `Easy` · java
 - [Q0.268 — Swap First and Last Words in Sentence](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) `Easy` · java
 - [Q0.269 — Most Frequent Character in String](./Problems/Level-1/General/Q0.269-most-frequent-character-in-string) `Easy` · java
 - [Q0.271 — Print Duplicate Characters in String](./Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string) `Easy` · java
