@@ -481,8 +481,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q263-ugly-number-problem",
       "lastSolvedAt": "2027-01-02T15:26:32.331Z"
+    },
+    "Q0.209": {
+      "questionId": "Q0.209",
+      "title": "Check Happy Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.209-check-happy-number",
+      "lastSolvedAt": "2027-01-02T15:26:41.604Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-02T15:26:32.332Z"
+  "lastSynced": "2027-01-02T15:26:41.604Z"
 }
