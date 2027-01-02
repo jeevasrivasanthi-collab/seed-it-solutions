@@ -14,6 +14,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2027-01-02 | [Q0.179 - Frequency of Each Digit in a Number](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) |
 | 2027-01-02 | [Q0.240 - Check Consecutive Elements in Array](./Problems/Level-1/General/Q0.240-check-consecutive-elements-in-array) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.240-check-consecutive-elements-in-array) |
 | 2027-01-02 | [Q0.209 - Check Happy Number](./Problems/Level-1/General/Q0.209-check-happy-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.209-check-happy-number) |
 | 2027-01-02 | [Q263 - Ugly Number Problem](./Problems/Level-1/General/Q263-ugly-number-problem) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q263-ugly-number-problem) |
@@ -22,7 +23,6 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2027-01-02 | [Q507 - Perfect Number Problem](./Problems/Level-1/General/Q507-perfect-number-problem) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q507-perfect-number-problem) |
 | 2027-01-02 | [Q0.290 - Armstrong Number Check](./Problems/Level-1/General/Q0.290-armstrong-number-check) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.290-armstrong-number-check) |
 | 2027-01-02 | [Q0.207 - Check Trimorphic Number](./Problems/Level-1/General/Q0.207-check-trimorphic-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.207-check-trimorphic-number) |
-| 2027-01-02 | [Q0.179 - Frequency of Each Digit in a Number](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number) |
 | 2026-12-31 | [Q0.227 - Reverse Second Half of Array](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.227-reverse-second-half-of-array) |
 | 2026-12-31 | [Q0.269 - Most Frequent Character in String](./Problems/Level-1/General/Q0.269-most-frequent-character-in-string) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.269-most-frequent-character-in-string) |
 | 2026-12-30 | [Q0.321 - Valid Anagram](./Problems/Level-1/General/Q0.321-valid-anagram) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.321-valid-anagram) |
