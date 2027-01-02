@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-34%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-4-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-30-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-35%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-4-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-31-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 34 solutions
+- **JAVA**: 35 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2027-01-02 | [Q268 - Missing Number](./Problems/Level-1/General/Q268-missing-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q268-missing-number) |
 | 2027-01-02 | [Q507 - Perfect Number Problem](./Problems/Level-1/General/Q507-perfect-number-problem) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q507-perfect-number-problem) |
 | 2027-01-02 | [Q0.290 - Armstrong Number Check](./Problems/Level-1/General/Q0.290-armstrong-number-check) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.290-armstrong-number-check) |
 | 2027-01-02 | [Q0.207 - Check Trimorphic Number](./Problems/Level-1/General/Q0.207-check-trimorphic-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.207-check-trimorphic-number) |
@@ -38,12 +39,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-20 | [Q0.56 - Sum of Factorials from 1 to N](./Problems/Level-1/General/Q0.56-sum-of-factorials-from-1-to-n) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.56-sum-of-factorials-from-1-to-n) |
 | 2026-12-19 | [Q0.59 - Check Power of Two](./Problems/Level-1/General/Q0.59-check-power-of-two) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.59-check-power-of-two) |
 | 2026-12-18 | [Q0.44 - Valid Triangle by Three Sides](./Problems/Level-1/Math/Q0.44-valid-triangle-by-three-sides) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.44-valid-triangle-by-three-sides) |
-| 2026-12-18 | [Q0.35 - Check Divisibility by 3](./Problems/Level-1/Math/Q0.35-check-divisibility-by-3) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.35-check-divisibility-by-3) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (34 Problems)</b></summary>
+<summary><b>Level 1 (35 Problems)</b></summary>
 
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) `Beginner` · java
 - [Q0.9 — Print Integer with Explicit Sign](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) `Easy` · java
@@ -78,6 +78,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.290 — Armstrong Number Check](./Problems/Level-1/General/Q0.290-armstrong-number-check) `Easy` · java
 - [Q0.321 — Valid Anagram](./Problems/Level-1/General/Q0.321-valid-anagram) `Easy` · java
 - [Q0.323 — Top K Frequent Elements](./Problems/Level-1/General/Q0.323-top-k-frequent-elements) `Easy` · java
+- [Q268 — Missing Number](./Problems/Level-1/General/Q268-missing-number) `Easy` · java
 - [Q507 — Perfect Number Problem](./Problems/Level-1/General/Q507-perfect-number-problem) `Easy` · java
 
 </details>
