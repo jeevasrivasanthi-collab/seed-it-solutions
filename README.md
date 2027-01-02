@@ -14,9 +14,9 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2027-01-02 | [Q0.209 - Check Happy Number](./Problems/Level-1/General/Q0.209-check-happy-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.209-check-happy-number) |
 | 2027-01-02 | [Q0.240 - Check Consecutive Elements in Array](./Problems/Level-1/General/Q0.240-check-consecutive-elements-in-array) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.240-check-consecutive-elements-in-array) |
 | 2027-01-02 | [Q0.290 - Armstrong Number Check](./Problems/Level-1/General/Q0.290-armstrong-number-check) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.290-armstrong-number-check) |
-| 2027-01-02 | [Q0.209 - Check Happy Number](./Problems/Level-1/General/Q0.209-check-happy-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.209-check-happy-number) |
 | 2027-01-02 | [Q263 - Ugly Number Problem](./Problems/Level-1/General/Q263-ugly-number-problem) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q263-ugly-number-problem) |
 | 2027-01-02 | [Q1137 - N-th Tribonacci Number Problem](./Problems/Level-1/General/Q1137-n-th-tribonacci-number-problem) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q1137-n-th-tribonacci-number-problem) |
 | 2027-01-02 | [Q268 - Missing Number](./Problems/Level-1/General/Q268-missing-number) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q268-missing-number) |
